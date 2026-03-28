@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Mahima 👋
 
-<!--
-**mahima-arora12/mahima-arora12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Senior Machine Learning Engineer** at **Apple** based in London. My journey over the last 4+ years at Apple has taken me from a Software Engineering role in Hyderabad to leading ML initiatives in the UK, giving me a unique, full-stack perspective on artificial intelligence.
 
-Here are some ideas to get you started:
+### 🚀 Professional Focus
+- **Production ML:** Bridging the gap between data science and robust software engineering to build highly scalable inference systems.
+- **Engineering Excellence:** Leveraging my strong SWE background to architect reliable, low-latency machine learning microservices.
+- **Mentorship & Leadership:** Guiding technical projects and mentoring engineers to build the next generation of intelligent features.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Technical Toolkit
+- **Core:** Python, C++, Java
+- **ML & Data:** PyTorch, TensorFlow, Scikit-Learn, Distributed Data Processing
+- **Systems:** MLOps, Microservices Architecture, Model Optimization, Scalable Inference
+
+---
+*"I believe the best machine learning systems are built on an unwavering foundation of clean, scalable software engineering."
